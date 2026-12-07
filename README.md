@@ -1,7 +1,13 @@
 # Text based game
-A simple text based game to engage users
-Its a menu driven game to help dostoskey to escape from room no. 17 
-The player has to find the code to open the door to escape from the room 
-The code is hidden in the items present in the room and theres a secret code in which nerds could only find out!
-Enjoy playing the game:)
-I have created this game using python programming language and it took me a decent chunk of time to create this game.This is a version 1 game future updates are made into this game. STAY TUNED!
+
+A menu-driven text adventure: help Dostoskey escape from room 17 by investigating the objects in the room and opening the safe.
+
+## Play the browser demo
+
+Open [`index.html`](./index.html) in a browser, or enable GitHub Pages for this repository to host the playable web demo. The game is implemented in plain HTML, CSS, and JavaScript so it runs without a server or build step. Its script uses a relative URL, so it also works under a GitHub Pages project subpath.
+
+## Run the original Python version
+
+```bash
+python "Text game.py"
+```
